@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+  <id>urn:uuid:a00eb455-08bd-52b9-9253-03cda35984b7</id>
+  <title>Daybreak</title>
+  <updated>2026-12-12T05:44:47Z</updated>
+  <link rel="self" href="https://hami-tal.github.io/daybreak/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  <link rel="start" href="https://hami-tal.github.io/daybreak/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  <entry>
+    <title>Daybreak — Saturday, 12 December 2026</title>
+    <id>urn:uuid:e5760f1f-030a-5b9f-930f-286769557247</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <link rel="http://opds-spec.org/acquisition" href="https://hami-tal.github.io/daybreak/issues/daybreak-2026-12-12.epub" type="application/epub+zip"/>
+  </entry>
+</feed>
